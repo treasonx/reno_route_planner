@@ -41,7 +41,7 @@ filterwarnings = ["ignore:Using `httpx` with `starlette.testclient`:DeprecationW
 
 [dependency-groups]
 dev = [
-    "hypothesis>=6.170.15",
+    "hypothesis>=6.170.17",
     "pyright>=1.1.414",
     "pytest>=9.2.0",
     "respx>=0.23.1",
